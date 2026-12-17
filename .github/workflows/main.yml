@@ -18,7 +18,7 @@ jobs:
 
         '
     - name: Setup msbuild
-      uses: microsoft/setup-msbuild@v2
+      uses: microsoft/setup-msbuild@v3
     - name: Build Sandboxie x86 (DLLs & svc)
       run: msbuild /t:build Sandboxie\SandboxDll.sln /p:Configuration="SbieRelease" /p:Platform=Win32 -maxcpucount:8
     - name: Build Sandboxie x64 (all)
@@ -75,7 +75,7 @@ jobs:
 
         '
     - name: Setup msbuild
-      uses: microsoft/setup-msbuild@v2
+      uses: microsoft/setup-msbuild@v3
     - name: Build Sandboxie x86 (DLLs & svc)
       run: msbuild /t:build Sandboxie\SandboxDll.sln /p:Configuration="SbieRelease" /p:Platform=Win32 -maxcpucount:8
     - name: Build Sandboxie ARM64 (all)
@@ -127,7 +127,7 @@ jobs:
     - name: Checkout code
       uses: actions/checkout@v4.1.7
     - name: Setup msbuild
-      uses: microsoft/setup-msbuild@v2
+      uses: microsoft/setup-msbuild@v3
     - name: Build Sandboxie x86 (all)
       run: msbuild /t:build Sandboxie\Sandbox.sln /p:Configuration="SbieRelease" /p:Platform=Win32 -maxcpucount:8
     - name: Install Qt5 x86
@@ -172,7 +172,7 @@ jobs:
 
         '
     - name: Setup msbuild
-      uses: microsoft/setup-msbuild@v2
+      uses: microsoft/setup-msbuild@v3
     - name: Build Sandboxie x86 (DLLs & svc)
       run: msbuild /t:build Sandboxie\SandboxDll.sln /p:Configuration="SbieRelease" /p:Platform=Win32 -maxcpucount:8
     - name: Build Sandboxie x64 (all)
