@@ -83,14 +83,14 @@ jobs:
     - name: Build Sandboxie ARM64EC (DLL)
       run: msbuild /t:build Sandboxie\SandboxDll.sln /p:Configuration="SbieRelease" /p:Platform=ARM64EC -maxcpucount:8
     - name: Install Qt6 x64
-      uses: jurplel/install-qt-action@v4.1.1
+      uses: jurplel/install-qt-action@v4.5.0
       with:
         version: ${{ env.qt6_version }}
         arch: win64_msvc2019_64
         tools: tools_opensslv3_x64
         cache: true
     - name: Install Qt6 ARM64
-      uses: jurplel/install-qt-action@v4.1.1
+      uses: jurplel/install-qt-action@v4.5.0
       with:
         version: ${{ env.qt6_version }}
         arch: win64_msvc2019_arm64
@@ -178,7 +178,7 @@ jobs:
     - name: Build Sandboxie x64 (all)
       run: msbuild /t:build Sandboxie\Sandbox.sln /p:Configuration="SbieRelease" /p:Platform=x64 -maxcpucount:8
     - name: Install Qt6 x64
-      uses: jurplel/install-qt-action@v4.1.1
+      uses: jurplel/install-qt-action@v4.5.0
       with:
         version: ${{ env.qt6_version }}
         arch: win64_msvc2019_64
