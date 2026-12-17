@@ -14,7 +14,7 @@ jobs:
 
         '
     - name: Checkout repo
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
     - name: Sync Sbie Plus language strings (.ts files)
       id: check
       shell: bash
@@ -55,7 +55,7 @@ jobs:
     timeout-minutes: 15
     steps:
     - name: Checkout repo
-      uses: actions/checkout@v4
+      uses: actions/checkout@v7
     - name: Setup msbuild
       uses: microsoft/setup-msbuild@v2
     - name: Build Sandboxie x86
